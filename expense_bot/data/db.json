@@ -1,0 +1,17 @@
+{
+  "accounts": [
+    {
+      "id": 1,
+      "name": "primary",
+      "balance": 9500
+    }
+  ],
+  "transactions": [
+    {
+      "id": 1,
+      "account_id": 1,
+      "amount": -500,
+      "category": "Food"
+    }
+  ]
+}

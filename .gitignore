@@ -1,0 +1,4 @@
+# Environment artifacts
+env/
+.env
+*.env
